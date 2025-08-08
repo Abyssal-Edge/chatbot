@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Water Safety Prediction Chatbot</title>
+    <link rel="stylesheet" href="style.css" />
+    <!-- TailwindCSS CDN (optional, can remove if not wanted) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="bg-blue-50 min-h-screen flex flex-col items-center justify-center">
+    <div class="w-full max-w-md mx-auto bg-white rounded-xl shadow-md overflow-hidden mt-10">
+      <div class="p-6">
+        <h1 class="text-2xl font-bold mb-4 text-blue-700">💧 Water Safety Chatbot</h1>
+        <div id="chat-window" class="h-80 overflow-y-auto border rounded p-3 bg-gray-50 mb-4"></div>
+        <form id="chat-form" class="flex gap-2">
+          <input id="user-input" type="text" class="flex-1 border rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-400" placeholder="Type your message..." autocomplete="off" />
+          <button type="submit" class="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700">Send</button>
+        </form>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

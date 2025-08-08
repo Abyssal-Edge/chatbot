@@ -1,0 +1,18 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+#chat-window {
+  min-height: 320px;
+  max-height: 320px;
+  background: #f8fafc;
+  font-size: 1rem;
+}
+.bot {
+  color: #2563eb;
+  margin-bottom: 0.5rem;
+}
+.user {
+  color: #0f172a;
+  text-align: right;
+  margin-bottom: 0.5rem;
+}
